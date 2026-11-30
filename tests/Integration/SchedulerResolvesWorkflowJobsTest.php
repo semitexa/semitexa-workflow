@@ -8,8 +8,8 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
 use Semitexa\Core\Container\ContainerFactory;
-use Semitexa\Workflow\Application\Service\WorkflowSideEffectRetryJob;
-use Semitexa\Workflow\Application\Service\WorkflowTimeoutJob;
+use Semitexa\Workflow\Application\Job\Workflow\WorkflowSideEffectRetryJob;
+use Semitexa\Workflow\Application\Job\Workflow\WorkflowTimeoutJob;
 use Semitexa\Workflow\Domain\Contract\WorkflowEngineInterface;
 
 /**
