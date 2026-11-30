@@ -15,7 +15,7 @@
         "semitexa/orm": ">=2026.10.29.1052 || dev-master",
         "semitexa/tenancy": "*",
         "semitexa/scheduler": ">=2026.10.29.1052 || dev-master",
-        "semitexa/update": ">=2026.05.08.1158 || dev-master"
+        "semitexa/update": "*"
     },
     "autoload": {
         "psr-4": {
@@ -32,7 +32,7 @@
                 "semitexa/core": "2026.11.04.1744",
                 "semitexa/scheduler": "2026.10.29.1052",
                 "semitexa/orm": "2026.10.29.1052",
-                "semitexa/update": "2026.05.08.1158"
+                "semitexa/update": "next"
             }
         }
     },
