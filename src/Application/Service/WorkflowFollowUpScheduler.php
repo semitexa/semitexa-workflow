@@ -7,6 +7,8 @@ namespace Semitexa\Workflow\Application\Service;
 use Semitexa\Core\Log\LoggerInterface;
 use Semitexa\Scheduler\Domain\Contract\DeduplicatingSchedulerInterface;
 use Semitexa\Scheduler\Domain\Contract\SchedulerInterface;
+use Semitexa\Workflow\Application\Job\Workflow\WorkflowSideEffectRetryJob;
+use Semitexa\Workflow\Application\Job\Workflow\WorkflowTimeoutJob;
 use Semitexa\Workflow\Domain\Model\TransitionDefinition;
 use Semitexa\Workflow\Domain\Model\WorkflowInstance;
 
